@@ -11,7 +11,7 @@ from .utils import get_logger
 
 logger = get_logger()
 
-REPORT_RECIPIENT = "maintenance@example.com"
+REPORT_RECIPIENT = os.getenv("REPORT_RECIPIENT", "maintenance@example.com")
 _FUNCTION_DIR = Path(__file__).resolve().parent.parent
 
 

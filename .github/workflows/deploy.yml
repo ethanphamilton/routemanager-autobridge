@@ -69,6 +69,7 @@ jobs:
           WORKWAVE_TERRITORY_ID: ${{ secrets.WORKWAVE_TERRITORY_ID }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           RESEND_FROM_ADDRESS: ${{ secrets.RESEND_FROM_ADDRESS }}
+          REPORT_RECIPIENT: ${{ secrets.REPORT_RECIPIENT }}
           CALLBACK_SHARED_SECRET: ${{ secrets.CALLBACK_SHARED_SECRET }}
         run: |
           # CATALYST_RUN_ARTIFACTS_FOLDER_ID intentionally omitted: Catalyst's
@@ -89,6 +90,7 @@ jobs:
           WORKWAVE_TERRITORY_ID=$WORKWAVE_TERRITORY_ID
           RESEND_API_KEY=$RESEND_API_KEY
           RESEND_FROM_ADDRESS=$RESEND_FROM_ADDRESS
+          REPORT_RECIPIENT=$REPORT_RECIPIENT
           EOF
           cat > functions/rm_callback/.env <<EOF
           CALLBACK_SHARED_SECRET=$CALLBACK_SHARED_SECRET
