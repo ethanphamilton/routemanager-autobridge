@@ -8,7 +8,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
@@ -41,7 +41,7 @@ jobs:
     #   - repository: this public snapshot holds no credentials and must never
     #     attempt a deploy at all.
     if: github.event_name == 'push' && github.repository == 'ethanphamilton/RM-autobridge'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
