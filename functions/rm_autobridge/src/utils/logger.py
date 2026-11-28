@@ -21,7 +21,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 
-
 _run_id_var: ContextVar[str] = ContextVar("run_id", default="")
 
 

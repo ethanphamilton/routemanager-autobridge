@@ -4,7 +4,6 @@ import zipfile
 import requests
 import pandas as pd
 
-
 # Maps Zoho CRM bulk-export API field names → canonical column names expected
 # by CSVReader. Only fields used by the pipeline are listed; all others are
 # dropped when the rename is applied.
